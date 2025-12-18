@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins');
+
+:root{
+    --darkbrown: rgb(87, 65, 38);
+    --darkbrown-dulltext: rgb(104, 88, 69);
+    --darkbrown-dullsolid: rgb(165, 147, 124);
+    --brown: rgb(202, 184, 157);
+    --brown-dullsolid: rgb(148, 137, 122);
+    --lightbrown: rgb(255, 239, 216);
+    --lightteal: rgb(127, 185, 166);
+    --lightteal-dullsolid: rgb(120, 156, 144);
+}
+.darkmode{
+    color: rgb(207, 207, 207);
+    /*i should've done proper naming lol*/
+    --darkbrown: rgb(157, 211, 173);
+    --darkbrown-dulltext: rgb(135, 184, 159);
+    --darkbrown-dullsolid: rgb(96, 160, 130);
+    --brown: rgb(95, 119, 109);
+    --brown-dullsolid: rgb(154, 187, 175);
+    --lightbrown: rgb(32, 54, 47);
+    --lightteal: rgb(110, 103, 90);
+    --lightteal-dullsolid: rgb(170, 162, 148);
+}
+body{
+    background-color: var(--lightbrown);
+    font-family: 'Poppins';
+}
+header{ /*just the logo part*/
+    border-bottom: 2px solid cadetblue;
+    background-color: var(--brown);
+}
+.navbar-brand{
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--darkbrown);
+}
+.navbar-brand:hover{
+    color: var(--darkbrown-dulltext);
+}
+.navbar-brand:focus{
+    color: var(--darkbrown-dulltext);
+}
+/*-------tabs*/
+.navbar{
+    background-color: var(--brown);
+    padding: 0;
+}
+.navbar-toggler{
+    border: 0;
+    width: 150px;
+}
+.navbar-toggler:hover{
+    background-color: cadetblue;
+    border: none;
+}
+.navbar-toggler:focus{
+    background-color: var(--brown-dullsolid);
+    border: none;
+}
+.navbar-toggler-icon{
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='30' height='30' fill='white' viewBox='0 0 16 16'><path stroke='white' stroke-linecap='round' stroke-width='2' d='M2 4h12M2 8h12M2 12h12'/></svg>");
+}
+
+.nav-pills .nav-link.active{
+    color: white;
+    background-color: cadetblue;
+}
+.nav-link{
+    color: var(--darkbrown);
+    width: 150px;
+    padding: 15px;
+}
+.nav-link:hover{
+    background-color: cadetblue;
+    color: white;
+}
+.nav-link:focus{
+    background-color: var(--darkbrown-dullsolid);
+    color: var(--darkbrown-dulltext);
+}
+a[href$=".html"]{
+    color: var(--brown-dullsolid);
+}
+/*-------card w carousel*/
+.card{
+    border: none;
+    background-color: transparent;
+}
+.carousel{
+   width:351px;
+   height: 460px;
+   align-items: center;
+}
+.carousel-inner{
+    border: 2px solid var(--lightteal);
+    border-bottom: none;
+    border-bottom-left-radius: 0%;
+    border-bottom-right-radius: 0%;
+}
+.carousel-item img{
+    width: 300px;
+}
+.carousel-caption{
+    color: white; 
+    text-shadow: 0 0 5px var(--lightteal),
+                0 0 10px var(--lightteal),
+                0 0 20px var(--lightteal);
+}
+.card-body{
+    background-color: var(--lightteal);
+    color: white;
+}
+/*Content*/
+h2{
+    color: var(--darkbrown);
+}
+#Hoo{
+    text-align: justify;
+}
+#LikesnDislikes{
+    background-color: var(--lightteal);
+    color: black;
+}
+#Hobbies{
+    justify-content: center;
+}
+#Hobbies figure img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+#Hobbies figcaption{
+    text-align: center;
+}
+time{
+    color: cadetblue;
+}
+/*-------Karaoke*/
+.Karaoke summary{
+    background-color: var(--brown);
+    font-weight: 500;
+    margin-block-end: 0.5rem;
+    padding: 0.75rem;
+    text-align: center;
+}
+.Karaoke summary:hover{
+    background-color: var(--brown-dullsolid);
+}
+table{
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5px;
+}
+td {
+    border: 1px solid var(--darkbrown);
+    text-align: left;
+    padding: 5px;
+}
+td:nth-child(even) {
+    width: 200px;
+}
+td:nth-child(odd) {
+    width: 10px;
+}
+.Karaoke details a{
+    padding: 5px;
+    margin-bottom: 5px;
+    text-decoration: none;
+    text-align: center;
+    background-color: var(--lightteal);
+    color: black;
+    display: block;
+}
+.Karaoke details a:hover{
+    background-color: var(--lightteal-dullsolid);
+}
+/*-------Songs*/
+.imagelinks .row{
+    display: flex;
+}
+.column{
+    flex: 33.33%;
+    padding: 5px;
+    position: relative;
+    width: 50%;
+}
+.songs img{
+    display: block;
+    width: 100%;
+}
+.songs a{
+    position: relative;
+    justify-content: center;
+}
+.overlay{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    overflow: hidden;
+    transition: .5s ease;
+    background-image: linear-gradient(to top, rgb(0, 0, 0), rgba(133, 133, 133, 0));
+}
+.column:hover .overlay{
+    height: 100%;
+}
+.text{
+    white-space: nowrap; 
+    color: white;
+    font-size: 15px;
+    position: absolute;
+    overflow: hidden;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+}
+
+mark{
+    background-color: var(--lightteal);
+    color: var(--lightbrown);
+}
+footer img{
+    position: relative;
+    width: 50px;
+    opacity: 0.7;
+}
+
+/*--for the other pages| back button w modal*/
+.nav button{
+    color: var(--darkbrown);
+    width: 150px;
+}
+.nav button:hover{
+    background-color: cadetblue;
+    color: white;
+}
+/*---modal part*/
+.modal-content{
+    background-color: var(--brown);
+    color: var(--darkbrown);
+}
+.modal-header{
+    border: 1px solid var(--brown-dullsolid);
+}
+.modal-footer{
+    border: 1px solid var(--brown-dullsolid);
+}
+.modal-footer a{
+    background-color: white;
+    border: 2px solid cadetblue;
+}
+.modal-footer a:hover{
+    background-color: cadetblue;
+    color: white;
+    border: 2px solid cadetblue;
+}
+
+
+/*---Karaoke Page*/
+form{
+    width: 900px;
+}
+/*---Search button*/
+.input-group .btn{
+    background-color: cadetblue;
+    color: white;
+}
+.input-group .btn:hover{
+    background-color: var(--darkbrown-dullsolid);
+    color: var(--darkbrown-dulltext);
+}
+/*Offcanvas*/
+.offcanvas{
+    background-color: var(--brown);
+    color: var(--darkbrown);
+}
+/*Collapse*/
+p .btn{
+    width: 200px;
+    border: 1px solid gray;
+}
+p .btn:hover{
+    background-color: var(--brown);
+    color: var(--darkbrown);
+}
+/*---CouncilRyS Page*/
+.badge{
+    opacity: 0.6;
+}
